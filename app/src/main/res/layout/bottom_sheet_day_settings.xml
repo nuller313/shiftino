@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#1E1E1E">
+
+    <!-- Drag Handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="16dp"
+        android:background="#404040"
+        android:alpha="0.5" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvDialogTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="تنظیمات روز"
+            android:textSize="20sp"
+            android:textColor="#FF6B00"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tvDateDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="۱۴۰۳/۰۱/۰۱"
+            android:textSize="18sp"
+            android:textColor="#B0B0B0"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvDayOfWeek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="شنبه"
+            android:textSize="16sp"
+            android:textColor="#FF6B00"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ساعت کاری موظفی"
+            android:textSize="16sp"
+            android:textColor="#B0B0B0"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <SeekBar
+                android:id="@+id/hoursSeekBar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:min="5"
+                android:max="12"
+                android:progress="7"
+                android:progressDrawable="@drawable/seekbar_progress"
+                android:thumb="@drawable/seekbar_thumb"
+                android:splitTrack="false"
+                android:layout_marginEnd="12dp" />
+
+            <TextView
+                android:id="@+id/tvSelectedHour"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="۷"
+                android:textSize="20sp"
+                android:textColor="#FF6B00"
+                android:textStyle="bold"
+                android:minWidth="40dp"
+                android:gravity="center" />
+
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/checkWorkingDay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="روز کاری است"
+            android:textSize="16sp"
+            android:textColor="#B0B0B0"
+            android:buttonTint="#FF6B00"
+            android:layout_marginBottom="24dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCancel"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:text="انصراف"
+                android:textSize="14sp"
+                app:cornerRadius="12dp"
+                app:backgroundTint="#404040" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSave"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="ذخیره"
+                android:textSize="14sp"
+                android:textColor="#FFFFFF"
+                app:cornerRadius="12dp"
+                app:backgroundTint="#FF6B00" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
